@@ -1,5 +1,7 @@
 # Weather App
 
+* Link: https://nehalafsar.github.io/Weather-App/
+
 This is a simple, modern weather application that allows users to check the current weather conditions for any city. The app is built using HTML, CSS, and JavaScript, and it fetches real-time weather data from the **OpenWeatherMap API**.
 
 ## Features
