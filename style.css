@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Ensure padding and border are included in element's total width and height */
+}
+
+body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .weather-container {
+            background-color: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            transition: all 0.3s ease-in-out;
+        }
+        .input-section {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+        }
+        .input-section input {
+            flex-grow: 1;
+            padding: 12px 15px;
+            border: 1px solid #cbd5e1; /* Light gray border */
+            border-radius: 10px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+        .input-section input:focus {
+            border-color: #6366f1; /* Indigo focus color */
+        }
+        .input-section button {
+            background-color: #6366f1; /* Indigo */
+            color: white;
+            padding: 12px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+        }
+        .input-section button:hover {
+            background-color: #4f46e5; /* Darker indigo on hover */
+            transform: translateY(-1px);
+        }
+        .input-section button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 5px rgba(99, 102, 241, 0.3);
+        }
+        .weather-display {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .weather-display h2 {
+            font-size: 2.25rem; /* text-4xl */
+            font-weight: 700; /* font-bold */
+            color: #1a202c; /* Dark gray */
+            margin-bottom: 5px;
+        }
+        .weather-display p {
+            font-size: 1.25rem; /* text-xl */
+            color: #4a5568; /* Medium gray */
+        }
+        .temperature {
+            font-size: 3.75rem; /* text-6xl */
+            font-weight: 700;
+            color: #1a202c;
+            margin-top: 10px;
+        }
+        .condition {
+            font-size: 1.5rem; /* text-2xl */
+            font-weight: 500;
+            color: #4a5568;
+            margin-bottom: 15px;
+        }
+        .weather-icon {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 10px;
+        }
+        .message {
+            color: #ef4444; /* Red for errors */
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        .loading {
+            font-size: 1.1rem;
+            color: #6366f1;
+            margin-top: 10px;
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 640px) {
+            body {
+                padding: 10px; /* Reduce overall padding on smaller screens */
+            }
+            .weather-container {
+                padding: 20px; /* Smaller padding inside the container */
+                gap: 15px; /* Reduce gap between elements */
+            }
+            .weather-display h2 {
+                font-size: 1.75rem; /* text-3xl for smaller screens */
+            }
+            .weather-display p {
+                font-size: 1rem; /* text-base */
+            }
+            .temperature {
+                font-size: 3rem; /* text-5xl for smaller screens */
+            }
+            .condition {
+                font-size: 1.25rem; /* text-xl for smaller screens */
+            }
+            .weather-icon {
+                width: 80px; /* Smaller icon */
+                height: 80px;
+            }
+            .input-section input,
+            .input-section button {
+                padding: 10px 15px; /* Slightly smaller padding for input and button */
+                font-size: 0.9rem;
+            }
+        }
